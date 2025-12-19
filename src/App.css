@@ -36,3 +36,9 @@
     transform: rotate(360deg);
   }
 }
+
+.img-hero {
+  width: 150px;
+  height: auto;
+  border-radius: 120px;
+}
